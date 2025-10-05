@@ -1,0 +1,18 @@
+table{
+    border-collapse: collapse;
+    text-align: right;
+}
+
+tr:nth-child(even) {
+  background: #e73939;
+}
+
+tr:hover {
+  background: #5099d1;
+}
+
+@media (max-width: 768px) {
+  body {
+    background: lightblue;
+  }
+}

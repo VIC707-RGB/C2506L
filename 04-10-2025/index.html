@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Todo List Cơ Bản</title>
+  <style>
+    body { font-family: Arial; text-align: center; margin-top: 40px; }
+    input { padding: 8px; width: 200px; }
+    button { padding: 8px 12px; margin-left: 5px; cursor: pointer; }
+    ul { list-style: none; padding: 0; margin-top: 20px; }
+    li { background: #f3f3f3; margin: 5px auto; padding: 8px; width: 250px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h2>Todo List</h2>
+  <form id="todoForm">
+    <input type="text" id="todoInput" placeholder="Nhập công việc..." required>
+    <button type="submit" id="submitBtn">Thêm</button>
+  </form>
+  <form id="todoFormEdit">
+    <input type="text" id="todoInputEdit" placeholder="Nhập công việc..." required>
+    <button type="submit" id="submitBtnEdit">Cập nhật</button>
+  </form>
+  <ul id="todoList"></ul>
+
+  <script src="index.js"></script>
+</body>
+</html>
